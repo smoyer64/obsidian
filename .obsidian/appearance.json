@@ -4,5 +4,6 @@
   "cssTheme": "Minimal",
   "enabledCssSnippets": [],
   "accentColor": "",
-  "monospaceFontFamily": "OpenDyslexicMono"
+  "monospaceFontFamily": "OpenDyslexicMono",
+  "showRibbon": true
 }
