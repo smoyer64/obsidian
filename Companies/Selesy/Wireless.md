@@ -12,12 +12,12 @@ Here is a complete, Markdown-formatted reference for your four UniFi UAP-AC-PRO 
 
 ## Summary Matrix
 
-|**Access Point**|**Location**|**2.4 GHz (20 MHz)**|**5 GHz (40 MHz, Non-DFS)**|**5 GHz Alt (80 MHz, w/ DFS)**|
-|---|---|---|---|---|
-|**AP 1**|Downstairs (Zone A — below tin ceiling)|**Ch 1**|**Ch 36** _(36 + 40)_|**Ch 36** _(36–48, Non-DFS)_|
-|**AP 2**|Downstairs (Zone B — middle)|**Ch 6**|**Ch 149** _(149 + 153)_|**Ch 149** _(149–161, Non-DFS)_|
-|**AP 3**|Downstairs (Zone C — ~50 ft north)|**Ch 11**|**Ch 44** _(44 + 48)_|**Ch 100** _(100–112, DFS)_|
-|**AP 4**|Upstairs (above tin ceiling)|**Ch 1** _(or Ch 11)_|**Ch 157** _(157 + 161)_|**Ch 52** _(52–64, DFS)_|
+| **Access Point** | **Location**                            | **2.4 GHz (20 MHz)**  | **5 GHz (40 MHz, Non-DFS)** | **5 GHz Alt (80 MHz, w/ DFS)**  |
+| ---------------- | --------------------------------------- | --------------------- | --------------------------- | ------------------------------- |
+| **AP 1**         | Downstairs (Zone A — below tin ceiling) | **Ch 1**              | **Ch 36** _(36 + 40)_       | **Ch 36** _(36–48, Non-DFS)_    |
+| **AP 2**         | Downstairs (Zone B — middle)            | **Ch 6**              | **Ch 149** _(149 + 153)_    | **Ch 149** _(149–161, Non-DFS)_ |
+| **AP 3**         | Downstairs (Zone C — ~50 ft north)      | **Ch 11**             | **Ch 44** _(44 + 48)_       | **Ch 100** _(100–112, DFS)_     |
+| **AP 4**         | Upstairs (above tin ceiling)            | **Ch 1** _(or Ch 11)_ | **Ch 157** _(157 + 161)_    | **Ch 52** _(52–64, DFS)_        |
 
 ## 2.4 GHz Radio Plan
 
